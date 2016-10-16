@@ -1,0 +1,60 @@
+Welcome to the Beyond wiki!
+
+# Command List
+## Console Commands
+Commands only accessible to the host through the command prompt that corresponds to the server. These are particularly important for externally performing admin commands, managing accounts, and setting accounts as Admins.
+* **npm install**: Installs the required node modules for the server. Typically only necessary upon initial downloading of the host files, and may be completely unnecessary in the future.
+* **node index.js [port]**: Starts the server on the designated port. Any of the functions below naturally require the server to be running to be recognized.
+* **Remove [name(;name2...)]**: Removes the given usernames from the logins and deletes their settings. As a necessary measure, this also disconnects any of the named users.
+* **Ban [name]**: Prevents the given username from logging in, and prevents that IP from logging into the server. Also disconnects the named user.
+* **Unban [name]**: Removes a user from the ban list, allowing them to log in again.
+* **Boot [name]**: Disconnects the given username if they are connected.
+* **Guest/Player/Admin [name]**: Sets the given username to the given permission level.
+* **ListPlayers**: Lists the usernames and permission levels of the players that are currently logged in.
+* **ListAccounts**: Lists all registered usernames.
+* **Shutdown**: Closes the server.
+
+## Admin Commands
+Commands accessible to users who have their permission level set to Admin, through the client interface. Many of them are accessed by right-clicking the name of a user that is logged in through the Players Online tab of the interface, while others are directly accessed from the Admin Commands tab.
+* **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above.
+* **Boot/Ban**: Identical to the console commands of the same names above.
+* **Edit Rules**: Modifies the written rules of the server that are displayed upon login. Allows basic HTML for text decoration.
+* **Edit MOTD**: Modifies the written Message of the Day that is displayed upon login. Allows basic HTML for text decoration.
+* **Edit Default Profile**: Modifies the default character profile, displayed when players set the profiles of their characters. This can be used to define required fields specific to the server or alter the basic formatting. Allows any HTML.
+* **Edit World Info**: Modifies the page displayed upon the login screen. This can be used to display initial info regarding the setting and nature of the server. Allows any HTML.
+
+## Player Commands
+Commands accessible to users who have their permission level set to Player or Admin, through the client interface. Most are accessed through the Player Commands tab of the interface or by right-clicking their characters.
+* **Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration.
+* **Show Rooms**: Displays the rooms that the user and their characters are in.
+* **Set Room**: Sets the room that the user is in, allowing them to receive posts from the named room, and causing their Narrations to be sent to the designated room. Can be set completely blank to leave the previous room.
+* **Create Dice [Dice]d[Faces]!**: Creates a dice macro with the given number of dice and faces, with exploding (rolling another die when you roll the maximum amount) as an option. For example, Dice can be set to 2 and Faces to 6 to roll two six-sided die.
+* **Roll (dice)**: Rolls the given dice macro and outputs the result to the OOC box. Accessed by left-clicking the dice macro in question.
+* **Delete (dice)**: Deletes a created dice macro. Accessed by right-clicking the dice macro in question.
+* **Say (derivative)**: Makes a post in quotation marks to the IC box with the right-clicked character derivative.
+* **Action (derivative)**: Makes an action post to the IC box with the right-clicked character derivative.
+* **Join Room (character)**: Sets the right-clicked character to the room in question, allowing the user to see posts within the given room and sending the Say and Action posts of the character to it.
+* **Leave Room (character)**: Sets the right-clicked character to be in no room, leaving any previously joined room.
+
+## Guest Commands
+Commands accessible to any user through the client interface.
+* **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
+* **Set OOC Color**: Allows the user to set the default color used for their OOC messages and Narrations.
+* **Open Logs/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
+* **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
+* **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
+* **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
+* **New Character**: Opens a modal for character creation, accessed by right-clicking in the Characters tab.
+* **New Group**: Opens a modal for group creation, accessed by right-clicking in the Characters tab.
+* **Create Derivative (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation.
+* **Delete Character (character)**: Removes the right-clicked character from the user's character list.
+* **Set Profile (character)**: Sets the profile linked to the character's id in the Character Database.
+* **Edit Derivative (derivative)**: Opens a modal to modify the right-clicked derivative's display options.
+* **Delete Derivative (derivative)**: Removes the right-clicked derivative from the user's character list.
+* **Omit Say (derivative)**: Makes a post in quotation marks to the OOC box with the right-clicked character derivative.
+* **Omit Action (derivative)**: Makes an action post to the OOC box with the right-clicked character derivative.
+* **Test Say (derivative)**: As Omit Say, but only displays for the user.
+* **Test Action (derivative)**: As Omit Action, but only displays for the user.
+* **Whisper (User)**: Sends a message exclusively to the user right-clicked in the Players Online tab.
+
+# User Interface
