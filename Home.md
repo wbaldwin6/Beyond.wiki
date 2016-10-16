@@ -11,7 +11,7 @@ Commands only accessible to the host through the command prompt that corresponds
 * **Boot [name]**: Disconnects the given username if they are connected.
 * **Guest/Player/Admin [name]**: Sets the given username to the given permission level.
 * **ListPlayers**: Lists the usernames and permission levels of the players that are currently logged in.
-* **ListAccounts**: Lists all registered usernames.
+* **ListAccounts**: Lists all registered usernames and their permission levels.
 * **Shutdown**: Closes the server.
 
 ## Admin Commands
@@ -39,7 +39,7 @@ Commands accessible to users who have their permission level set to Player or Ad
 ## Guest Commands
 Commands accessible to any user through the client interface.
 * **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
-* **Set OOC Color**: Allows the user to set the default color used for their OOC messages and Narrations.
+* **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
 * **Open Logs/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
 * **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
 * **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
