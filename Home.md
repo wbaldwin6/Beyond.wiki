@@ -57,4 +57,13 @@ Commands accessible to any user through the client interface.
 * **Test Action (derivative)**: As Omit Action, but only displays for the user.
 * **Whisper (User)**: Sends a message exclusively to the user right-clicked in the Players Online tab.
 
+## Database Commands
+Commands exclusive to the database section. All of them are performed by right-clicking an Entry or Directory.
+* **Add Entry (directory)**: Opens a modal to add an Entry into the right-clicked Directory.
+* **Add Directory (directory)**: Opens a modal to add a subdirectory into the right-clicked Directory.
+* **Delete (entry/directory)**: Prompts deletion of the right-clicked Entry or Directory. Requires Admin permission level; entries may also be deleted by their creators.
+* **Move To... (entry/directory)**: Opens a modal for moving the right-clicked Entry or Directory (and, in the latter case, all of its children) to another directory. Requires Admin permission level.
+* **Edit (entry)**: Opens a modal to modify a preexisting Entry. Requires Admin permission level or to be the creator of the post.
+* **Open in New Tab (entry)**: Opens an entry in its own window, instead of displaying it on the given page.
+
 # User Interface
