@@ -53,7 +53,7 @@ Commands accessible to any user through the client interface.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
 * **New Character**: Opens a modal for character creation, accessed by right-clicking in the Characters tab.
 * **New Group**: Opens a modal for group creation, accessed by right-clicking in the Characters tab.
-* **Create Derivative (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation.
+* **Modify Derivatives (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation and old ones to be modified en masse. Select none of the preexisting derivatives to add new ones.
 * **Delete Character (character)**: Removes the right-clicked character from the user's character list.
 * **Set Profile (character)**: Sets the profile linked to the character's id in the Character Database.
 * **Edit Derivative (derivative)**: Opens a modal to modify the right-clicked derivative's display options.
