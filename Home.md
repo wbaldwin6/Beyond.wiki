@@ -8,16 +8,19 @@ Commands only accessible to the host through the command prompt that corresponds
 * **Remove [name(;name2...)]**: Removes the given usernames from the logins and deletes their settings. As a necessary measure, this also disconnects any of the named users.
 * **Ban [name]**: Prevents the given username from logging in, and prevents that IP from logging into the server. Also disconnects the named user.
 * **Unban [name]**: Removes a user from the ban list, allowing them to log in again.
+* **Mute [name]**: Prevents a user from posting or editing posts.
+* **Unmute [name]**: Undoes a previous mute on a user.
 * **Boot [name]**: Disconnects the given username if they are connected.
 * **Guest/Player/Admin [name]**: Sets the given username to the given permission level.
 * **ListPlayers**: Lists the usernames and permission levels of the players that are currently logged in.
 * **ListAccounts**: Lists all registered usernames and their permission levels.
+* **ListBans**: List all banned IPs and usernames.
 * **Shutdown**: Closes the server.
 
 ## Admin Commands
 Commands accessible to users who have their permission level set to Admin, through the client interface. Many of them are accessed by right-clicking the name of a user that is logged in through the Players Online tab of the interface, while others are directly accessed from the Admin Commands tab.
 * **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above.
-* **Boot/Ban**: Identical to the console commands of the same names above.
+* **Boot/Ban/Mute/Unmute/List Bans**: Identical to the console commands of the same names above.
 * **Edit Rules**: Modifies the written rules of the server that are displayed upon login. Allows basic HTML for text decoration.
 * **Edit MOTD**: Modifies the written Message of the Day that is displayed upon login. Allows basic HTML for text decoration.
 * **Edit Default Profile**: Modifies the default character profile, displayed when players set the profiles of their characters. This can be used to define required fields specific to the server or alter the basic formatting. Allows any HTML.
@@ -30,6 +33,7 @@ Commands accessible to users who have their permission level set to Player or Ad
 * **Set Room**: Sets the room that the user is in, allowing them to receive posts from the named room, and causing their Narrations to be sent to the designated room. Can be set completely blank to leave the previous room.
 * **Create Dice [Dice]d[Faces]!**: Creates a dice macro with the given number of dice and faces, with exploding (rolling another die when you roll the maximum amount) as an option. For example, Dice can be set to 2 and Faces to 6 to roll two six-sided die.
 * **Roll (dice)**: Rolls the given dice macro and outputs the result to the OOC box. Accessed by left-clicking the dice macro in question.
+* **Private Roll (dice)**: Rolls the given dice macro and outputs the result only to the user. Accessed by right-clicking the dice macro in question.
 * **Delete (dice)**: Deletes a created dice macro. Accessed by right-clicking the dice macro in question.
 * **Say (derivative)**: Makes a post in quotation marks to the IC box with the right-clicked character derivative.
 * **Action (derivative)**: Makes an action post to the IC box with the right-clicked character derivative.
@@ -38,9 +42,12 @@ Commands accessible to users who have their permission level set to Player or Ad
 
 ## Guest Commands
 Commands accessible to any user through the client interface.
+* **Enter Checkbox OFF/ON**: Toggles the default setting of the checkbox in posting modals, which determines whether enter sends the post or simply performs a line break. Using shift+enter for line breaks works in either case.
+* **Menu Buttons OFF/ON**: Toggles buttons in the command tabs that allow opening the context menu without right-clicking, for mobile and other situations where right-clicking is problematic.
+* **Save Data**: Manually saves player data.
 * **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
 * **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
-* **Open Logs/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
+* **Open Logs/Database/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
 * **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
 * **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
