@@ -39,6 +39,9 @@ Commands accessible to users who have their permission level set to Player or Ad
 * **Action (derivative)**: Makes an action post to the IC box with the right-clicked character derivative.
 * **Join Room (character)**: Sets the right-clicked character to the room in question, allowing the user to see posts within the given room and sending the Say and Action posts of the character to it.
 * **Leave Room (character)**: Sets the right-clicked character to be in no room, leaving any previously joined room.
+* **Edit (post)**: Allows modification of the text content of an IC post. The original version will be available in the logs regardless, by clicking the edited post. Only works for the user's own posts.
+* **Full Edit (character post)**: Allows modification of the text, derivative, and post type of an IC character post. The original version will be available in the logs regardless, by clicking the edited post. Only works for the user's own posts.
+* **Delete Post (post)**: Removes an IC post from being displayed. It will still be available in the logs.
 
 ## Guest Commands
 Commands accessible to any user through the client interface.
@@ -48,6 +51,7 @@ Commands accessible to any user through the client interface.
 * **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
 * **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
 * **Open Logs/Database/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
+* **Set Notifications**: Opens a modal to add usernames, character names, or character IDs to be notified for upon posting. This notification temporarily changes the browser tab's icon and name and highlights the post in yellow for a short time.
 * **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
 * **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
@@ -63,6 +67,7 @@ Commands accessible to any user through the client interface.
 * **Test Say (derivative)**: As Omit Say, but only displays for the user.
 * **Test Action (derivative)**: As Omit Action, but only displays for the user.
 * **Whisper (User)**: Sends a message exclusively to the user right-clicked in the Players Online tab.
+* **Notify for Character (character post)**: Immediately adds the character ID of a given character to the user's notifications, by right-clicking an IC post.
 
 ## Database Commands
 Commands exclusive to the database section. All of them are performed by right-clicking an Entry or Directory.
@@ -72,5 +77,7 @@ Commands exclusive to the database section. All of them are performed by right-c
 * **Move To... (entry/directory)**: Opens a modal for moving the right-clicked Entry or Directory (and, in the latter case, all of its children) to another directory. Requires Admin permission level.
 * **Edit (entry/directory)**: Opens a modal to modify a preexisting Entry or Directory. Requires Admin permission level or to be the creator of the post.
 * **Open in New Tab (entry)**: Opens an entry in its own window, instead of displaying it on the given page.
+* **Search**: Allows searching the entire database by title or text content. All results are displayed in the opened modal.
+* **Toggle Names**: Displays usernames next to posts in the database, or disables this display when active.
 
 # User Interface
