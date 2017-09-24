@@ -25,6 +25,7 @@ Commands accessible to users who have their permission level set to Admin, throu
 * **Edit MOTD**: Modifies the written Message of the Day that is displayed upon login. Allows basic HTML for text decoration.
 * **Edit Default Profile**: Modifies the default character profile, displayed when players set the profiles of their characters. This can be used to define required fields specific to the server or alter the basic formatting. Allows any HTML.
 * **Edit World Info**: Modifies the page displayed upon the login screen. This can be used to display initial info regarding the setting and nature of the server. Allows any HTML.
+* **Edit Title**: Modifies the text of the browser tab. For logs and databases, this server title appears in parentheses. Allows no HTML.
 
 ## Player Commands
 Commands accessible to users who have their permission level set to Player or Admin, through the client interface. Most are accessed through the Player Commands tab of the interface or by right-clicking their characters.
