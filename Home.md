@@ -29,7 +29,7 @@ Commands accessible to users who have their permission level set to Admin, throu
 
 ## Player Commands
 Commands accessible to users who have their permission level set to Player or Admin, through the client interface. Most are accessed through the Player Commands tab of the interface or by right-clicking their characters.
-* **Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration. Can also be accessed by right-clicking the IC box.
+* **[Persistent] Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration. Can also be accessed by right-clicking the IC box. The Persistent Narrate command creates a box that will not close after one message.
 * **Show Rooms**: Displays the rooms that the user and their characters are in.
 * **Set Room**: Sets the room that the user is in, allowing them to receive posts from the named room, and causing their Narrations to be sent to the designated room. Can be set completely blank to leave the previous room.
 * **Create Dice [Dice]d[Faces]!**: Creates a dice macro with the given number of dice and faces, with exploding (rolling another die when you roll the maximum amount) as an option. For example, Dice can be set to 2 and Faces to 6 to roll two six-sided die.
@@ -37,7 +37,7 @@ Commands accessible to users who have their permission level set to Player or Ad
 * **Private Roll (dice)**: Rolls the given dice macro and outputs the result only to the user. Accessed by right-clicking the dice macro in question.
 * **Delete (dice)**: Deletes a created dice macro. Accessed by right-clicking the dice macro in question.
 * **Say (derivative)**: Makes a post in quotation marks to the IC box with the right-clicked character derivative.
-* **Action (derivative)**: Makes an action post to the IC box with the right-clicked character derivative.
+* **Action/Unnamed (derivative)**: Makes an action post to the IC box with the right-clicked character derivative. Unnamed will create an action post without the character's name included.
 * **Join Room (character)**: Sets the right-clicked character to the room in question, allowing the user to see posts within the given room and sending the Say and Action posts of the character to it.
 * **Leave Room (character)**: Sets the right-clicked character to be in no room, leaving any previously joined room.
 * **Edit (post)**: Allows modification of the text content of an IC post. The original version will be available in the logs regardless, by clicking the edited post. Only works for the user's own posts.
@@ -64,11 +64,13 @@ Commands accessible to any user through the client interface.
 * **Edit Derivative (derivative)**: Opens a modal to modify the right-clicked derivative's display options.
 * **Delete Derivative (derivative)**: Removes the right-clicked derivative from the user's character list.
 * **Omit Say (derivative)**: Makes a post in quotation marks to the OOC box with the right-clicked character derivative.
-* **Omit Action (derivative)**: Makes an action post to the OOC box with the right-clicked character derivative.
+* **Omit Action/Unnamed (derivative)**: Makes an action post to the OOC box with the right-clicked character derivative. Unnamed will create an action post that omits the character's name.
 * **Test Say (derivative)**: As Omit Say, but only displays for the user.
-* **Test Action (derivative)**: As Omit Action, but only displays for the user.
+* **Test Action/Unnamed (derivative)**: As Omit Action/Unnamed, but only displays for the user.
+* **Set Active Character (character)**: Creates a persistent box for making posts to either IC or OOC. Select the FI of the derivative you intend to make a post with; IC, Omit, or Test; and Action, Say, or Unnamed, then make your posts as if you had selected the appropriate command with the selected derivative.
 * **Whisper (User)**: Sends a message exclusively to the user right-clicked in the Players Online tab.
 * **Notify for Character (character post)**: Immediately adds the character ID of a given character to the user's notifications, by right-clicking an IC post.
+* **Clear IC/OOC**: Accessed by right-clicking the box you wish to clear, it empties the box of all posts. This does not affect logs or the interface of other players.
 
 ## Database Commands
 Commands exclusive to the database section. All of them are performed by right-clicking an Entry or Directory.
