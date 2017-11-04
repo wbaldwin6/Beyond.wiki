@@ -19,8 +19,8 @@ Commands only accessible to the host through the command prompt that corresponds
 
 ## Admin Commands
 Commands accessible to users who have their permission level set to Admin, through the client interface. Many of them are accessed by right-clicking the name of a user that is logged in through the Players Online tab of the interface, while others are directly accessed from the Admin Commands tab.
-* **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above.
-* **Boot/Ban/Mute/Unmute/List Bans**: Identical to the console commands of the same names above.
+* **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above. Only available by right-clicking a player's name in the Players Online tab or a player's post.
+* **Boot/Ban/Unban/Mute/Unmute/List Bans**: Identical to the console commands of the same names above. **Boot** is only available by right-clicking a player's name in the Players Online tab or a player's post.
 * **Edit Rules**: Modifies the written rules of the server that are displayed upon login. Allows basic HTML for text decoration.
 * **Edit MOTD**: Modifies the written Message of the Day that is displayed upon login. Allows basic HTML for text decoration.
 * **Edit Default Profile**: Modifies the default character profile, displayed when players set the profiles of their characters. This can be used to define required fields specific to the server or alter the basic formatting. Allows any HTML.
@@ -29,7 +29,7 @@ Commands accessible to users who have their permission level set to Admin, throu
 
 ## Player Commands
 Commands accessible to users who have their permission level set to Player or Admin, through the client interface. Most are accessed through the Player Commands tab of the interface or by right-clicking their characters.
-* **Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration.
+* **Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration. Can also be accessed by right-clicking the IC box.
 * **Show Rooms**: Displays the rooms that the user and their characters are in.
 * **Set Room**: Sets the room that the user is in, allowing them to receive posts from the named room, and causing their Narrations to be sent to the designated room. Can be set completely blank to leave the previous room.
 * **Create Dice [Dice]d[Faces]!**: Creates a dice macro with the given number of dice and faces, with exploding (rolling another die when you roll the maximum amount) as an option. For example, Dice can be set to 2 and Faces to 6 to roll two six-sided die.
@@ -77,8 +77,10 @@ Commands exclusive to the database section. All of them are performed by right-c
 * **Delete (entry/directory)**: Prompts deletion of the right-clicked Entry or Directory. Requires Admin permission level; entries may also be deleted by their creators.
 * **Move To... (entry/directory)**: Opens a modal for moving the right-clicked Entry or Directory (and, in the latter case, all of its children) to another directory. Requires Admin permission level.
 * **Edit (entry/directory)**: Opens a modal to modify a preexisting Entry or Directory. Requires Admin permission level or to be the creator of the post.
+* **Lock/Unlock (directory)**: Locks or unlocks a directory. When a directory is locked, only Admins can make changes to the directory and its children.
 * **Open in New Tab (entry)**: Opens an entry in its own window, instead of displaying it on the given page.
 * **Search**: Allows searching the entire database by title or text content. All results are displayed in the opened modal.
 * **Toggle Names**: Displays usernames next to posts in the database, or disables this display when active.
+* **Login**: Used to Login. Use the same Login as in the main server, to retrieve your permissions. Necessary to make changes to the Database.
 
 # User Interface
