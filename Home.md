@@ -86,3 +86,20 @@ Commands exclusive to the database section. All of them are performed by right-c
 * **Login**: Used to Login. Use the same Login as in the main server, to retrieve your permissions. Necessary to make changes to the Database.
 
 # User Interface
+## Main Page
+TODO: Fill this out
+
+## Character Database
+TODO: Fill this out
+
+## Logs
+![An example logs page](https://i.imgur.com/uphbrTp.png)
+
+The logs files are organized into sections by the month and year which they occurred on. These sections can be left-clicked to display or hide their contents. Within each section is a list of hyperlinks which lead to the actual logs files when clicked on. At the bottom of the page is a search section, where one can search the logs for any string. The search results will be displayed in a new tab, either as a list of hyperlinks to the logs files containing the specified search string or as the string "No results found!" if the search string is not found at all.
+
+## Database
+![An example database](https://i.imgur.com/q0QJEFm.png)
+
+The database is divided into two sections: The navigation pane, and the display pane. The two sections are divided by a bar which can be slid left or right to resize the displays. The navigation pane is laid out like a file system, with what will henceforth be called directories and entries. When created, a directory will contain nothing; this can be changed by right-clicking the directory and pressing "Add Entry" or "Add Directory". Entries are simply HTML pages, and should be written as such. When you left-click the name of an entry in the navigation pane, it will be displayed in the display pane on the right. A directory will start closed (see 2), and can be left-clicked to be opened (see 1) and closed again to display or hide its contents. Every database consists of one top-level directory, called "database", which cannot be deleted or renamed.
+
+In order to modify the database, one must log in using their login information from the main page of the server. If one wishes to see who created an entry, the Toggle Names button will display or hide the names of the creators of all visible entries. The Search button will create a popup box which will allow one to search entries for keywords in the title or body. The results may then be left-clicked as one would in the navigation pane.
