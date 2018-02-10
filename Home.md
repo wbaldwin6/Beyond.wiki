@@ -12,6 +12,7 @@ Commands only accessible to the host through the command prompt that corresponds
 * **Unmute [name]**: Undoes a previous mute on a user.
 * **Boot [name]**: Disconnects the given username if they are connected.
 * **Guest/Player/Admin [name]**: Sets the given username to the given permission level.
+* **Announce [text]**: Sends a server announcement to all connected clients. Follows the same HTML limitations as client posts.
 * **ListPlayers**: Lists the usernames and permission levels of the players that are currently logged in.
 * **ListAccounts**: Lists all registered usernames and their permission levels.
 * **ListBans**: List all banned IPs and usernames.
