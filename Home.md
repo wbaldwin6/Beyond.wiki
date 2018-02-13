@@ -70,7 +70,8 @@ Commands accessible to any user through the client interface.
 * **Test Action/Unnamed (derivative)**: As Omit Action/Unnamed, but only displays for the user.
 * **Set Active Character (character)**: Creates a persistent box for making posts to either IC or OOC. Select the FI of the derivative you intend to make a post with; IC, Omit, or Test; and Action, Say, or Unnamed, then make your posts as if you had selected the appropriate command with the selected derivative.
 * **Whisper (User)**: Sends a message exclusively to the user right-clicked in the Players Online tab.
-* **Notify for Character (character post)**: Immediately adds the character ID of a given character to the user's notifications, by right-clicking an IC post.
+* **Notify for Character (character post)**: Immediately adds the character ID of a given character to the user's notifications, by right-clicking an IC post. **Stop Notifying (C)** appears instead when the ID is already on the notification list and undoes this.
+* **Notify for Player (IC post)**: Immediately adds the username of a given post to the user's notifications, by right-clicking an IC post. **Stop Notifying (P)** appears instead when the username is already on the notification list and undoes this.
 * **Clear IC/OOC**: Accessed by right-clicking the box you wish to clear, it empties the box of all posts. This does not affect logs or the interface of other players.
 
 ## Database Commands
