@@ -27,20 +27,20 @@ Commands accessible to users who have their permission level set to Admin, throu
 * **Edit Default Profile**: Modifies the default character profile, displayed when players set the profiles of their characters. This can be used to define required fields specific to the server or alter the basic formatting. Allows any HTML.
 * **Edit World Info**: Modifies the page displayed upon the login screen. This can be used to display initial info regarding the setting and nature of the server. Allows any HTML.
 * **Edit Title**: Modifies the text of the browser tab. For logs and databases, this server title appears in parentheses. Allows no HTML.
+* **Set Public**: Takes a Discord ID and sets the server as public, periodically pinging the Beyond Hub.
+* **Set Private**: Sets the server back to the default and stops pinging.
+* **Show Admin Logs**: Displays a list of all admin commands used, and who they were used by and on, for accountability.
+* **Open Lists**: Opens a Character Database-like list of characters in the tab, allowing modification and deletion of profiles.
 
 ## Player Commands
 Commands accessible to users who have their permission level set to Player or Admin, through the client interface. Most are accessed through the Player Commands tab of the interface or by right-clicking their characters.
 * **[Persistent] Narrate**: Allows the user to send messages to the IC box, typically for the sake of setting a scene or describing a situation. These messages use the text color of the user. Allows basic HTML for text decoration. Can also be accessed by right-clicking the IC box. The Persistent Narrate command creates a box that will not close after one message.
-* **Show Rooms**: Displays the rooms that the user and their characters are in.
-* **Set Room**: Sets the room that the user is in, allowing them to receive posts from the named room, and causing their Narrations to be sent to the designated room. Can be set completely blank to leave the previous room.
 * **Create Dice [Dice]d[Faces]!**: Creates a dice macro with the given number of dice and faces, with exploding (rolling another die when you roll the maximum amount) as an option. For example, Dice can be set to 2 and Faces to 6 to roll two six-sided die.
 * **Roll (dice)**: Rolls the given dice macro and outputs the result to the OOC box. Accessed by left-clicking the dice macro in question.
 * **Private Roll (dice)**: Rolls the given dice macro and outputs the result only to the user. Accessed by right-clicking the dice macro in question.
 * **Delete (dice)**: Deletes a created dice macro. Accessed by right-clicking the dice macro in question.
 * **Say (derivative)**: Makes a post in quotation marks to the IC box with the right-clicked character derivative.
 * **Action/Unnamed (derivative)**: Makes an action post to the IC box with the right-clicked character derivative. Unnamed will create an action post without the character's name included.
-* **Join Room (character)**: Sets the right-clicked character to the room in question, allowing the user to see posts within the given room and sending the Say and Action posts of the character to it.
-* **Leave Room (character)**: Sets the right-clicked character to be in no room, leaving any previously joined room.
 * **Edit (post)**: Allows modification of the text content of an IC post. The original version will be available in the logs regardless, by clicking the edited post. Only works for the user's own posts.
 * **Full Edit (character post)**: Allows modification of the text, derivative, and post type of an IC character post. The original version will be available in the logs regardless, by clicking the edited post. Only works for the user's own posts.
 * **Delete Post (post)**: Removes an IC post from being displayed. It will still be available in the logs.
