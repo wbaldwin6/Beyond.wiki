@@ -29,6 +29,7 @@ Commands accessible to users who have their permission level set to Admin, throu
 * **Edit Title**: Modifies the text of the browser tab. For logs and databases, this server title appears in parentheses. Allows no HTML.
 * **Set Public**: Takes a Discord ID and sets the server as public, periodically pinging the Beyond Hub.
 * **Set Private**: Sets the server back to the default and stops pinging.
+* **Clean Logs**: Removes all log files, in room folders and otherwise, that are below the given number of KB in size. Please note that this is permanent, use it with discretion.
 * **Show Admin Logs**: Displays a list of all admin commands used, and who they were used by and on, for accountability.
 * **Open Lists**: Opens a Character Database-like list of characters in the tab, allowing modification and deletion of profiles.
 
