@@ -55,6 +55,7 @@ Commands accessible to any user through the client interface.
 * **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
 * **Open Logs/Database/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
 * **Set Notifications**: Opens a modal to add usernames, character names, or character IDs to be notified for upon posting. This notification temporarily changes the browser tab's icon and name and highlights the post in yellow for a short time.
+* **Set Rooms**: Opens a modal to add rooms to listen to from the main 'lobby'. Any posts from these rooms will be tagged with the name of the room they originate from. Also, Active and Action Modals will display a drop-down menu with any rooms that have been set to send posts to that room.
 * **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
 * **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
