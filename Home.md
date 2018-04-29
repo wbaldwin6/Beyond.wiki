@@ -50,6 +50,7 @@ Commands accessible to users who have their permission level set to Player or Ad
 Commands accessible to any user through the client interface.
 * **Enter Checkbox OFF/ON**: Toggles the default setting of the checkbox in posting modals, which determines whether enter sends the post or simply performs a line break. Using shift+enter for line breaks works in either case.
 * **Menu Buttons OFF/ON**: Toggles buttons in the command tabs that allow opening the context menu without right-clicking, for mobile and other situations where right-clicking is problematic.
+* **Compact Characters OFF/ON**: Toggles the display of derivatives in the Characters tab. When ON, derivatives will appear in compact rows without names (these can be found by mousing over), and dragging will snap horizontally rather than vertically.
 * **Save Data**: Manually saves player data.
 * **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
 * **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
@@ -61,11 +62,12 @@ Commands accessible to any user through the client interface.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
 * **New Character**: Opens a modal for character creation, accessed by right-clicking in the Characters tab.
 * **New Group**: Opens a modal for group creation, accessed by right-clicking in the Characters tab.
-* **Modify Derivatives (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation and old ones to be modified en masse. Select none of the preexisting derivatives to add new ones.
+* **Modify Derivatives (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation and old ones to be modified or deleted en masse. Select none of the preexisting derivatives to add new ones.
 * **Delete Character (character)**: Removes the right-clicked character from the user's character list.
 * **Set Profile (character)**: Sets the profile linked to the character's id in the Character Database.
 * **Edit Derivative (derivative)**: Opens a modal to modify the right-clicked derivative's display options.
 * **Delete Derivative (derivative)**: Removes the right-clicked derivative from the user's character list.
+* **Mod from Derivative (derivative)**: As Modify Derivatives, but the defaults for color and text formatting are taken from the given derivative rather than the character's first derivative.
 * **Omit Say (derivative)**: Makes a post in quotation marks to the OOC box with the right-clicked character derivative.
 * **Omit Action/Unnamed (derivative)**: Makes an action post to the OOC box with the right-clicked character derivative. Unnamed will create an action post that omits the character's name.
 * **Test Say (derivative)**: As Omit Say, but only displays for the user.
