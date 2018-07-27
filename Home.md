@@ -51,7 +51,7 @@ Commands accessible to any user through the client interface.
 * **Enter Checkbox OFF/ON**: Toggles the default setting of the checkbox in posting modals, which determines whether enter sends the post or simply performs a line break. Using shift+enter for line breaks works in either case.
 * **Menu Buttons OFF/ON**: Toggles buttons in the command tabs that allow opening the context menu without right-clicking, for mobile and other situations where right-clicking is problematic.
 * **Compact Characters OFF/ON**: Toggles the display of derivatives in the Characters tab. When ON, derivatives will appear in compact rows without names (these can be found by mousing over), and dragging will snap horizontally rather than vertically.
-* **Save Data**: Manually saves player data.
+* **Listed Icons OFF/ON**: Toggles the display of the first icon in the Characters tab. When ON, the first face icon of a character will appear next to their name when the derivative list is collapsed, similar to a derivative.
 * **Input an OOC Message**: While not a command button, typing into the bottom bar and pressing enter allows messages to be sent to the OOC box, prefaced with the user's name. Allows basic HTML for text decoration.
 * **Set Text Color**: Allows the user to set the default color used for their OOC messages, dice rolls, and Narrations.
 * **Open Logs/Database/Character Database**: Opens the index of the given section of the server, allowing navigation to various log files and character profiles by clicking the links therein.
