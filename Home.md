@@ -20,7 +20,7 @@ Commands only accessible to the host through the command prompt that corresponds
 
 ## Admin Commands
 Commands accessible to users who have their permission level set to Admin, through the client interface. Many of them are accessed by right-clicking the name of a user that is logged in through the Players Online tab of the interface, while others are directly accessed from the Admin Commands tab.
-* **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above. Only available by right-clicking a player's name in the Players Online tab or a player's post.
+* **Make Guest/Player/Admin (User)**: Identical to the Guest/Player/Admin [name] console commands above. Available by right-clicking a player's name in the Players Online tab or a player's post as well as commands in the Admin Command list, allowing selection from the full list of accounts.
 * **Boot/Ban/Unban/Mute/Unmute/List Bans**: Identical to the console commands of the same names above. **Boot** is only available by right-clicking a player's name in the Players Online tab or a player's post.
 * **Edit Rules**: Modifies the written rules of the server that are displayed upon login. Allows basic HTML for text decoration.
 * **Edit MOTD**: Modifies the written Message of the Day that is displayed upon login. Allows basic HTML for text decoration.
@@ -60,6 +60,8 @@ Commands accessible to any user through the client interface.
 * **Show Rules**: Displays the rules into the OOC box again. Typically useful to look over them again or browse changes to them since login.
 * **Show MOTD**: Displays the Message of the Day into the OOC box again. Typically useful to look over it again or browse changes to it since login.
 * **Show World Info**: Opens a window with the World Info page that was previously displayed at login. Typically useful to look over it again or browse changes to it since login.
+* **Show Default Profile**: Opens a modal with the default profile HTML, allowing it to easily be browsed, previewed, and copied.
+* **Show Charlist Stats**: Outputs the number of groups, characters, and derivatives the player has.
 * **New Character**: Opens a modal for character creation, accessed by right-clicking in the Characters tab.
 * **New Group**: Opens a modal for group creation, accessed by right-clicking in the Characters tab.
 * **Modify Derivatives (character)**: Opens a modal for editing the right-clicked character, allowing new derivatives to be added after creation and old ones to be modified or deleted en masse. Select none of the preexisting derivatives to add new ones.
